@@ -1,0 +1,1 @@
+import{Navigate}from'react-router-dom';import type{ReactNode}from'react';import{useAuth}from'../services/auth';export function ProtectedRoute({children}:{children:ReactNode}){const{user,loading}=useAuth();if(loading)return <div className="loading">Preparando tu espacio…</div>;return user?<>{children}</>:<Navigate to="/login" replace/>}
