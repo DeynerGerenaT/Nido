@@ -1,0 +1,2 @@
+import { Navigate, Route, Routes } from 'react-router-dom';
+export default function App(){return <Routes><Route path="/login" element={<main>Bienvenido a NIDO</main>} /><Route path="*" element={<Navigate to="/login" replace/>}/></Routes>}
